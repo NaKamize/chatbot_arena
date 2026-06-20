@@ -11,26 +11,14 @@ https://www.kaggle.com/competitions/llm-classification-finetuning/leaderboard
 
 ## Current Results
 
-### DistilBERT
+### Final Solution
 
 - Submission status: submitted
-- Rank: 112 / 257
+- Rank: 120 / 273
 - Name: Jozef Makis
 - Score: 1.04331
-- Submissions: 5
-- Last updated: 1d
-- Model: DistilBERT notebook
+- Model: Fine-tuned transformer on prompt-response pairs ensembled with XGBoost, LightGBM and CatBoost
 
-### TF-IDF Baseline
-
-- Submission status: submitted
-- Rank: 168 / 263
-- Model: TF-IDF + chi-square feature selection baseline
-
-## Baseline Summary
-
-- Text parsing from conversation turns (`prompt`, `response_a`, `response_b`)
-- Multiple TF-IDF vocabularies (prompt + response blocks)
-- Chi-square (`chi2`) feature selection
-- Multiclass classifier for `model_a`, `model_b`, `tie`
-- Submission file generated as `submission.csv`
+- Hybrid ensemble blending deep text and tabular predictions
+- Fine-tuned DeBERTa-v3 handles deep semantic text processing
+- XGBoost, LightGBM, CatBoost ensemble processes tabular data
