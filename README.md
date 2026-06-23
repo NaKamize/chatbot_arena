@@ -14,7 +14,7 @@ https://www.kaggle.com/competitions/llm-classification-finetuning/leaderboard
 ### Final Solution
 
 - Submission status: submitted
-- Rank: 120 / 273
+- Rank: 116 / 257
 - Name: Jozef Makis
 - Score: 1.04331
 - Model: Fine-tuned transformer on prompt-response pairs ensembled with XGBoost, LightGBM and CatBoost
