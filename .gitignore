@@ -9,3 +9,4 @@ __pycache__/
 .vscode/
 distilbert_preference_model/
 deberta_gbdt_pipeline/
+.env
